@@ -14,6 +14,7 @@ function getComputerChoice() {
     }
 }
 
+
 // Initialise Scores
 let playerScore = 0;
 let compScore = 0;
